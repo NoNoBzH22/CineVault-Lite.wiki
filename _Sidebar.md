@@ -1,4 +1,4 @@
 * [Home](Home)
-* [Installation](Installation & Deployment)
+* [Installation](Installation)
 * [Configuration](Configuration)
 * [User Guide](User-Guide)
